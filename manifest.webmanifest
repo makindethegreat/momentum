@@ -1,0 +1,10 @@
+{
+  "name": "Momentum — Personal Execution System",
+  "short_name": "Momentum",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eee9df",
+  "theme_color": "#eee9df",
+  "description": "A personal execution system for January to June 2027.",
+  "icons": []
+}
